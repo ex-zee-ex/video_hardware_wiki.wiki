@@ -11,12 +11,14 @@ here is a general style suggestion for how to write, tho i do not intend in enfo
 
 all right, have fun!!
 
-videonics mx1
+<details>
+<summary>videonics mx1</summary>
 
 the videonics mx1 has a reliable tbc, is usually pretty inexpensive, and has some unique strengths.  However the necessity of digital menu diving turns off folks more accustomed to mixers with a more direct and performative interface.
 pros: offers lumakeying and chromakeying, both with excellent control.  Solarize, vertical flip, and horizontal flip are nice effects to have although the flips each have their own noticable digital stutter.  There are a ridiculous number of fades and wipes to choose from that all have a lot of potential with internal lines.
 cons:requires an additional screen for doing literally anything, low performative value.  can have issues with latency on the fader   
 
+</details>
 
 panasonic mx50
 
